@@ -1,0 +1,35 @@
+C:\Users\Senai.CEPEAS21103946\source\repos\Calculadora IMC\Calculadora IMC\bin\Debug\net8.0-windows\Calculadora IMC.exe
+C:\Users\Senai.CEPEAS21103946\source\repos\Calculadora IMC\Calculadora IMC\bin\Debug\net8.0-windows\Calculadora IMC.deps.json
+C:\Users\Senai.CEPEAS21103946\source\repos\Calculadora IMC\Calculadora IMC\bin\Debug\net8.0-windows\Calculadora IMC.runtimeconfig.json
+C:\Users\Senai.CEPEAS21103946\source\repos\Calculadora IMC\Calculadora IMC\bin\Debug\net8.0-windows\Calculadora IMC.dll
+C:\Users\Senai.CEPEAS21103946\source\repos\Calculadora IMC\Calculadora IMC\bin\Debug\net8.0-windows\Calculadora IMC.pdb
+C:\Users\Senai.CEPEAS21103946\source\repos\Calculadora IMC\Calculadora IMC\obj\Debug\net8.0-windows\Calculadora_IMC.Form1.resources
+C:\Users\Senai.CEPEAS21103946\source\repos\Calculadora IMC\Calculadora IMC\obj\Debug\net8.0-windows\Calculadora_IMC.Properties.Resources.resources
+C:\Users\Senai.CEPEAS21103946\source\repos\Calculadora IMC\Calculadora IMC\obj\Debug\net8.0-windows\Calculadora IMC.csproj.GenerateResource.cache
+C:\Users\Senai.CEPEAS21103946\source\repos\Calculadora IMC\Calculadora IMC\obj\Debug\net8.0-windows\Calculadora IMC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Senai.CEPEAS21103946\source\repos\Calculadora IMC\Calculadora IMC\obj\Debug\net8.0-windows\Calculadora IMC.AssemblyInfoInputs.cache
+C:\Users\Senai.CEPEAS21103946\source\repos\Calculadora IMC\Calculadora IMC\obj\Debug\net8.0-windows\Calculadora IMC.AssemblyInfo.cs
+C:\Users\Senai.CEPEAS21103946\source\repos\Calculadora IMC\Calculadora IMC\obj\Debug\net8.0-windows\Calculadora IMC.csproj.CoreCompileInputs.cache
+C:\Users\Senai.CEPEAS21103946\source\repos\Calculadora IMC\Calculadora IMC\obj\Debug\net8.0-windows\Calculadora IMC.dll
+C:\Users\Senai.CEPEAS21103946\source\repos\Calculadora IMC\Calculadora IMC\obj\Debug\net8.0-windows\refint\Calculadora IMC.dll
+C:\Users\Senai.CEPEAS21103946\source\repos\Calculadora IMC\Calculadora IMC\obj\Debug\net8.0-windows\Calculadora IMC.pdb
+C:\Users\Senai.CEPEAS21103946\source\repos\Calculadora IMC\Calculadora IMC\obj\Debug\net8.0-windows\Calculadora IMC.genruntimeconfig.cache
+C:\Users\Senai.CEPEAS21103946\source\repos\Calculadora IMC\Calculadora IMC\obj\Debug\net8.0-windows\ref\Calculadora IMC.dll
+C:\Users\Senai.CEPEAS21103946\Source\Repos\Design\Calculadora IMC\Calculadora IMC\bin\Debug\net8.0-windows\Calculadora IMC.exe
+C:\Users\Senai.CEPEAS21103946\Source\Repos\Design\Calculadora IMC\Calculadora IMC\bin\Debug\net8.0-windows\Calculadora IMC.deps.json
+C:\Users\Senai.CEPEAS21103946\Source\Repos\Design\Calculadora IMC\Calculadora IMC\bin\Debug\net8.0-windows\Calculadora IMC.runtimeconfig.json
+C:\Users\Senai.CEPEAS21103946\Source\Repos\Design\Calculadora IMC\Calculadora IMC\bin\Debug\net8.0-windows\Calculadora IMC.dll
+C:\Users\Senai.CEPEAS21103946\Source\Repos\Design\Calculadora IMC\Calculadora IMC\bin\Debug\net8.0-windows\Calculadora IMC.pdb
+C:\Users\Senai.CEPEAS21103946\Source\Repos\Design\Calculadora IMC\Calculadora IMC\obj\Debug\net8.0-windows\Calculadora_IMC.Form1.resources
+C:\Users\Senai.CEPEAS21103946\Source\Repos\Design\Calculadora IMC\Calculadora IMC\obj\Debug\net8.0-windows\Calculadora_IMC.Properties.Resources.resources
+C:\Users\Senai.CEPEAS21103946\Source\Repos\Design\Calculadora IMC\Calculadora IMC\obj\Debug\net8.0-windows\Calculadora IMC.csproj.GenerateResource.cache
+C:\Users\Senai.CEPEAS21103946\Source\Repos\Design\Calculadora IMC\Calculadora IMC\obj\Debug\net8.0-windows\Calculadora IMC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Senai.CEPEAS21103946\Source\Repos\Design\Calculadora IMC\Calculadora IMC\obj\Debug\net8.0-windows\Calculadora IMC.AssemblyInfoInputs.cache
+C:\Users\Senai.CEPEAS21103946\Source\Repos\Design\Calculadora IMC\Calculadora IMC\obj\Debug\net8.0-windows\Calculadora IMC.AssemblyInfo.cs
+C:\Users\Senai.CEPEAS21103946\Source\Repos\Design\Calculadora IMC\Calculadora IMC\obj\Debug\net8.0-windows\Calculadora IMC.csproj.CoreCompileInputs.cache
+C:\Users\Senai.CEPEAS21103946\Source\Repos\Design\Calculadora IMC\Calculadora IMC\obj\Debug\net8.0-windows\Calculadora IMC.sourcelink.json
+C:\Users\Senai.CEPEAS21103946\Source\Repos\Design\Calculadora IMC\Calculadora IMC\obj\Debug\net8.0-windows\Calculadora IMC.dll
+C:\Users\Senai.CEPEAS21103946\Source\Repos\Design\Calculadora IMC\Calculadora IMC\obj\Debug\net8.0-windows\refint\Calculadora IMC.dll
+C:\Users\Senai.CEPEAS21103946\Source\Repos\Design\Calculadora IMC\Calculadora IMC\obj\Debug\net8.0-windows\Calculadora IMC.pdb
+C:\Users\Senai.CEPEAS21103946\Source\Repos\Design\Calculadora IMC\Calculadora IMC\obj\Debug\net8.0-windows\Calculadora IMC.genruntimeconfig.cache
+C:\Users\Senai.CEPEAS21103946\Source\Repos\Design\Calculadora IMC\Calculadora IMC\obj\Debug\net8.0-windows\ref\Calculadora IMC.dll
